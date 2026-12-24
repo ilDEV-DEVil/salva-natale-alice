@@ -3,37 +3,37 @@
   "subtitle": "Una missione (non proprio volontaria) per salvare il Natale",
   "package": 1,
   "landingPageUrl": "https://ildev-devil.github.io/level_up/",
-  "backgroundMusic": "/audio/jingle-bit-adventure.mp3",
+  "backgroundMusic": "audio/jingle-bit-adventure.mp3",
   "homeBackground": {
-    "desktop": "/images/backgrounds/villaggio-natalizio.png",
-    "mobile": "/images/backgrounds/villaggio-natalizio-mobile.png"
+    "desktop": "images/backgrounds/villaggio-natalizio.png",
+    "mobile": "images/backgrounds/villaggio-natalizio-mobile.png"
   },
   "endMessage": "Buon Natale, {{p.nome}}! Grazie per aver salvato il Natale (e per il lavoro non retribuito).",
   "characters": {
     "Narratore": {
-      "image": "/images/characters/narratore.png",
+      "image": "images/characters/narratore.png",
       "name": "Elfin",
       "genere": "M"
     },
     "Protagonista": {
-      "image": "/images/characters/protagonista.png",
+      "image": "images/characters/protagonista.png",
       "name": "Darìo",
       "genere": "M"
     },
     "Grumpo": {
-      "image": "/images/characters/Grumpo.png",
+      "image": "images/characters/Grumpo.png",
       "name": "Grumpo"
     },
     "Babbo Natale": {
-      "image": "/images/characters/babbo-natale.png",
+      "image": "images/characters/babbo-natale.png",
       "name": "Babbo Natale"
     },
     "Bussola": {
-      "image": "/images/characters/bussola.png",
+      "image": "images/characters/bussola.png",
       "name": "Bussola"
     },
     "Fiocco": {
-      "image": "/images/characters/fiocco.png",
+      "image": "images/characters/fiocco.png",
       "name": "Fiocco"
     },
     "Tutti": {
@@ -43,19 +43,19 @@
   },
   "items": {
     "cronostella": {
-      "image": "/images/items/cronostella.png",
+      "image": "images/items/cronostella.png",
       "name": "Il Cronostella"
     },
     "manuale": {
-      "image": "/images/items/manuale.png",
+      "image": "images/items/manuale.png",
       "name": "Manuale del Cronostella"
     },
     "regalo": {
-      "image": "/images/items/regalo.png",
+      "image": "images/items/regalo.png",
       "name": "Ultimo regalo da consegnare"
     },
     "tazza": {
-      "image": "/images/items/tazza.png",
+      "image": "images/items/tazza.png",
       "name": "Una tazza"
     }
   },
@@ -64,8 +64,8 @@
       "id": 1,
       "title": "Prologo",
       "background": {
-        "desktop": "/images/backgrounds/soggiorno.png",
-        "mobile": "/images/backgrounds/soggiorno-mobile.png"
+        "desktop": "images/backgrounds/soggiorno.png",
+        "mobile": "images/backgrounds/soggiorno-mobile.png"
       },
       "dialogues": [
         {
@@ -122,8 +122,8 @@
       "id": 2,
       "title": "Capitolo 1: Un'offerta di lavoro indesiderata",
       "background": {
-        "desktop": "/images/backgrounds/soggiorno.png",
-        "mobile": "/images/backgrounds/soggiorno-mobile.png"
+        "desktop": "images/backgrounds/soggiorno.png",
+        "mobile": "images/backgrounds/soggiorno-mobile.png"
       },
       "dialogues": [
         {
@@ -591,8 +591,8 @@
       "id": 13,
       "title": "Capitolo 1: Un'offerta di lavoro indesiderata",
       "background": {
-        "desktop": "/images/backgrounds/soggiorno.png",
-        "mobile": "/images/backgrounds/soggiorno-mobile.png"
+        "desktop": "images/backgrounds/soggiorno.png",
+        "mobile": "images/backgrounds/soggiorno-mobile.png"
       },
       "selectable": false,
       "dialogues": [
@@ -638,8 +638,8 @@
       "id": 3,
       "title": "Capitolo 2: Emergenza al Polo Nord",
       "background": {
-        "desktop": "/images/backgrounds/camera-babbo-natale.png",
-        "mobile": "/images/backgrounds/camera-babbo-natale-mobile.png"
+        "desktop": "images/backgrounds/camera-babbo-natale.png",
+        "mobile": "images/backgrounds/camera-babbo-natale-mobile.png"
       },
       "dialogues": [
         {
@@ -852,8 +852,8 @@
       "id": 4,
       "title": "Capitolo 3: Una squadra di professionisti",
       "background": {
-        "desktop": "/images/backgrounds/officina-babbo-natale.png",
-        "mobile": "/images/backgrounds/officina-babbo-natale-mobile.png"
+        "desktop": "images/backgrounds/officina-babbo-natale.png",
+        "mobile": "images/backgrounds/officina-babbo-natale-mobile.png"
       },
       "dialogues": [
         {
@@ -1131,8 +1131,8 @@
       "id": 5,
       "title": "Capitolo 4: Il giro del mondo in troppi minuti",
       "background": {
-        "desktop": "/images/backgrounds/volo-notturno.png",
-        "mobile": "/images/backgrounds/volo-notturno-mobile.png"
+        "desktop": "images/backgrounds/volo-notturno.png",
+        "mobile": "images/backgrounds/volo-notturno-mobile.png"
       },
       "dialogues": [
         {
@@ -1296,8 +1296,8 @@
       "id": 6,
       "title": "Capitolo 4: Il giro del mondo in troppi minuti",
       "background": {
-        "desktop": "/images/backgrounds/villaggio-natalizio.png",
-        "mobile": "/images/backgrounds/villaggio-natalizio-mobile.png"
+        "desktop": "images/backgrounds/villaggio-natalizio.png",
+        "mobile": "images/backgrounds/villaggio-natalizio-mobile.png"
       },
       "selectable": false,
       "dialogues": [
@@ -1451,8 +1451,8 @@
       "id": 7,
       "title": "Capitolo 4: Il giro del mondo in troppi minuti",
       "background": {
-        "desktop": "/images/backgrounds/salotto-biscotti.png",
-        "mobile": "/images/backgrounds/salotto-biscotti-mobile.png"
+        "desktop": "images/backgrounds/salotto-biscotti.png",
+        "mobile": "images/backgrounds/salotto-biscotti-mobile.png"
       },
       "selectable": false,
       "dialogues": [
@@ -1802,8 +1802,8 @@
       "id": 14,
       "title": "Capitolo 4: Il giro del mondo in troppi minuti",
       "background": {
-        "desktop": "/images/backgrounds/salotto-biscotti.png",
-        "mobile": "/images/backgrounds/salotto-biscotti-mobile.png"
+        "desktop": "images/backgrounds/salotto-biscotti.png",
+        "mobile": "images/backgrounds/salotto-biscotti-mobile.png"
       },
       "selectable": false,
       "dialogues": [
@@ -1831,8 +1831,8 @@
       "id": 8,
       "title": "Capitolo 5: Quasi una vittoria",
       "background": {
-        "desktop": "/images/backgrounds/volo-notturno.png",
-        "mobile": "/images/backgrounds/volo-notturno-mobile.png"
+        "desktop": "images/backgrounds/volo-notturno.png",
+        "mobile": "images/backgrounds/volo-notturno-mobile.png"
       },
       "dialogues": [
         {
@@ -2010,8 +2010,8 @@
       "id": 9,
       "title": "Capitolo 6: Il Natale si è fermato",
       "background": {
-        "desktop": "/images/backgrounds/volo-notturno.png",
-        "mobile": "/images/backgrounds/volo-notturno-mobile.png"
+        "desktop": "images/backgrounds/volo-notturno.png",
+        "mobile": "images/backgrounds/volo-notturno-mobile.png"
       },
       "dialogues": [
         {
@@ -2278,8 +2278,8 @@
       "id": 10,
       "title": "Capitolo 7: La vera magia del Natale",
       "background": {
-        "desktop": "/images/backgrounds/volo-notturno.png",
-        "mobile": "/images/backgrounds/volo-notturno-mobile.png"
+        "desktop": "images/backgrounds/volo-notturno.png",
+        "mobile": "images/backgrounds/volo-notturno-mobile.png"
       },
       "dialogues": [
         {
@@ -2860,8 +2860,8 @@
       "id": 15,
       "title": "Capitolo 7: La vera magia del Natale",
       "background": {
-        "desktop": "/images/backgrounds/volo-notturno.png",
-        "mobile": "/images/backgrounds/volo-notturno-mobile.png"
+        "desktop": "images/backgrounds/volo-notturno.png",
+        "mobile": "images/backgrounds/volo-notturno-mobile.png"
       },
       "selectable": false,
       "dialogues": [
@@ -2979,8 +2979,8 @@
       "id": 11,
       "title": "Capitolo 8: Il regalo tanto atteso",
       "background": {
-        "desktop": "/images/backgrounds/soggiorno.png",
-        "mobile": "/images/backgrounds/soggiorno-mobile.png"
+        "desktop": "images/backgrounds/soggiorno.png",
+        "mobile": "images/backgrounds/soggiorno-mobile.png"
       },
       "dialogues": [
         {
@@ -3252,8 +3252,8 @@
       "id": 12,
       "title": "Epilogo: Il narratore",
       "background": {
-        "desktop": "/images/backgrounds/soggiorno.png",
-        "mobile": "/images/backgrounds/soggiorno-mobile.png"
+        "desktop": "images/backgrounds/soggiorno.png",
+        "mobile": "images/backgrounds/soggiorno-mobile.png"
       },
       "dialogues": [
         {
