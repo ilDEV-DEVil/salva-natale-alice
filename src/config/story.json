@@ -12,7 +12,7 @@
   "characters": {
     "Narratore": {
       "image": "images/characters/narratore.png",
-      "name": "Elfin",
+      "name": "Elfin (narratore)",
       "genere": "M"
     },
     "Protagonista": {
